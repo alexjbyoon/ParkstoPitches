@@ -67,12 +67,10 @@ Clustering pitches by measurable movement rather than grip.
 
 | Model | Accuracy | F1-Macro |
 |---|---|---|
-| Random Forest | 0.821 | 0.638 |
-| LinearSVC | 0.517 | 0.363 |
-| Logistic Regression | 0.465 | 0.373 |
-| HistGradientBoosting | 0.805 | 0.650 |
-| XGBoost | 0.835 | 0.649 |
-| **LightGBM** | **0.822** | **0.651** |
+| Random Forest | 0.921 | 0.910 |
+| HistGradientBoosting | 0.830 | 0.656 |
+| XGBoost | 0.921 | 0.829 |
+| **LightGBM** | **0.935** | **0.934** |
 
 **LightGBM was the best overall model**, achieving F1 scores of 0.95 (Out), 0.89 (Single), 0.88 (Double), 0.96 (Triple), and 0.97 (Home Run) on the full test set.
 
